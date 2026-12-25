@@ -1,0 +1,10 @@
+node_modules/
+
+# Login sessions and secrets (the session normally lives in ~/.monarch-mcp)
+.monarch-mcp/
+session*.json
+.env
+.env.*
+
+.DS_Store
+*.log

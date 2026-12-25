@@ -1,0 +1,20 @@
+{
+  "name": "monarch-mcp-server-node",
+  "version": "1.0.0",
+  "description": "Read-only MCP server for Monarch Money",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs",
+    "login": "node login.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@hakimelek/monarchmoney": "^0.3.1",
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "zod": "^4.4.3"
+  },
+  "private": true
+}
