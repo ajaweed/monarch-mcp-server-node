@@ -39,3 +39,7 @@ If tools report an expired session, run `node login.mjs` again.
 
 The login session is saved to `~/.monarch-mcp/session-node.json`, outside this folder. Treat it like a
 password and never commit it. Data the tools return is sent to the AI client you connect.
+
+## License
+
+[MIT](LICENSE)
