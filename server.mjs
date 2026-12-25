@@ -44,7 +44,10 @@ async function run(fn) {
     const mm = await client();
     return textResult(await fn(mm));
   } catch (e) {
-    return { content: [{ type: "text", text: `Error: ${e.message}` }], isError: true };
+    const message = /\b401\b/.test(e.message)
+      ? "Monarch login expired. Run `node login.mjs` in a terminal to log in again."
+      : e.message;
+    return { content: [{ type: "text", text: `Error: ${message}` }], isError: true };
   }
 }
 
